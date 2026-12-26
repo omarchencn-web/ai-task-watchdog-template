@@ -1,0 +1,27 @@
+{
+  "state_dir": "../state",
+  "default_grace_minutes": 30,
+  "tasks": [
+    {
+      "id": "daily_summary_report",
+      "name": "Daily Summary Report",
+      "marker_dir": "markers/daily_summary_report",
+      "grace_minutes": 20,
+      "due_after": "08:30"
+    },
+    {
+      "id": "data_sync_job",
+      "name": "Data Sync Job",
+      "marker_dir": "markers/data_sync_job",
+      "grace_minutes": 20,
+      "due_after": "08:30"
+    },
+    {
+      "id": "backup_health_check",
+      "name": "Backup Health Check",
+      "marker_dir": "markers/backup_health_check",
+      "grace_minutes": 30,
+      "due_after": "08:30"
+    }
+  ]
+}
